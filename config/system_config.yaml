@@ -1,0 +1,303 @@
+# Online Work AI System Configuration
+
+system:
+  name: "OnlineWorkAI"
+  version: "1.0.0"
+  description: "Autonomous AI system for finding and completing online work"
+  
+  # Core operational settings
+  max_concurrent_tasks: 5
+  auto_approval_threshold: 0.85
+  learning_enabled: true
+  compliance_checking: true
+  
+  # Performance settings
+  target_success_rate: 0.85
+  min_quality_score: 0.8
+  max_execution_time_minutes: 120
+  max_daily_earnings: 500.0
+
+# Platform Configuration
+platforms:
+  # Freelance platforms
+  freelance:
+    - upwork
+    - fiverr
+    - freelancer
+  
+  # Micro-task platforms
+  micros:
+    - mturk
+    - clickworker
+    - appen
+  
+  # Content platforms
+  content:
+    - writing
+    - design
+    - video
+  
+  # Remote job boards
+  remote_jobs:
+    - remoteok
+    - weworkremotely
+    - angel_list
+
+# Web Scraping Configuration
+scraping:
+  # Request settings
+  request_delay: 2.0
+  max_retries: 3
+  timeout: 30
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  
+  # Anti-detection
+  proxy_enabled: false
+  user_agent_rotation: true
+  session_management: true
+  
+  # Rate limiting
+  per_platform_limits:
+    upwork: 1000  # requests per hour
+    fiverr: 2000
+    freelancer: 1500
+    mturk: 500
+    remoteok: 300
+
+# Task Execution Configuration
+execution:
+  # Quality thresholds
+  auto_submit_threshold: 0.9
+  quality_minimum: 0.8
+  human_oversight_threshold: 0.7
+  
+  # Iteration settings
+  max_iterations: 3
+  quality_improvement_threshold: 0.05
+  
+  # Backup and recovery
+  backup_submissions: true
+  auto_retry_failed: true
+  retry_delay_minutes: 5
+  
+  # Task type specific settings
+  task_specific:
+    content_writing:
+      min_word_count: 300
+      max_word_count: 5000
+      seo_optimization: true
+      plagiarism_check: true
+    
+    data_entry:
+      accuracy_threshold: 0.95
+      validation_required: true
+      double_check: true
+    
+    research:
+      source_minimum: 3
+      fact_verification: true
+      citation_required: true
+    
+    transcription:
+      accuracy_threshold: 0.9
+      timestamps_required: true
+      speaker_identification: false
+
+# Learning and Optimization
+learning:
+  # Performance tracking
+  performance_tracking: true
+  pattern_recognition: true
+  earning_optimization: true
+  
+  # Model training
+  auto_retrain: true
+  retrain_frequency_hours: 24
+  min_samples_for_training: 50
+  
+  # Insights generation
+  insight_confidence_threshold: 0.7
+  insight_impact_threshold: 0.6
+  auto_optimization: true
+
+# Compliance and Ethics
+compliance:
+  # Global requirements
+  require_ai_disclosure: true
+  maximum_ai_percentage: 0.8
+  human_oversight_required: true
+  
+  # Platform-specific settings
+  platform_specific:
+    upwork:
+      disclosure_required: true
+      ai_percentage_limit: 0.8
+      human_oversight: true
+    
+    fiverr:
+      disclosure_required: true
+      ai_percentage_limit: 0.7
+      human_oversight: true
+    
+    mturk:
+      disclosure_required: false
+      ai_percentage_limit: 0.0
+      human_oversight: true
+  
+  # Ethical guidelines
+  ethical_rules:
+    - "Always disclose AI involvement when required"
+    - "Maintain high quality standards"
+    - "Respect platform terms of service"
+    - "Protect client data and privacy"
+    - "Avoid unfair competition with human workers"
+
+# Earning Prediction
+earning_prediction:
+  # Model settings
+  confidence_threshold: 0.7
+  prediction_horizon_days: 7
+  
+  # Market analysis
+  market_trends: true
+  seasonal_adjustment: true
+  competition_analysis: true
+  
+  # Risk assessment
+  risk_factors:
+    - low_payment
+    - tight_deadlines
+    - ambiguous_requirements
+    - high_competition
+    - client_history
+
+# Security and Privacy
+security:
+  # Data protection
+  encrypt_sensitive_data: true
+  auto_purge_data_days: 30
+  backup_frequency_hours: 6
+  
+  # Access control
+  api_key_rotation_days: 90
+  access_logging: true
+  audit_trail: true
+  
+  # Privacy settings
+  anonymize_client_data: true
+  gdpr_compliance: true
+  data_retention_policy: "30_days"
+
+# Monitoring and Alerting
+monitoring:
+  # Performance monitoring
+  performance_metrics: true
+  error_tracking: true
+  resource_usage: true
+  
+  # Health checks
+  health_check_interval_minutes: 15
+  automatic_recovery: true
+  escalation_rules:
+    - level: "warning"
+      condition: "success_rate < 0.8"
+      action: "log_and_continue"
+    - level: "error"
+      condition: "success_rate < 0.6"
+      action: "reduce_automation"
+    - level: "critical"
+      condition: "success_rate < 0.4"
+      action: "emergency_shutdown"
+
+# Notification Settings
+notifications:
+  # Alert channels
+  email_alerts: false
+  webhook_alerts: false
+  local_logging: true
+  
+  # Alert conditions
+  alert_on:
+    - high_error_rate
+    - low_earning_performance
+    - compliance_violations
+    - platform_issues
+    - security_events
+
+# Logging Configuration
+logging:
+  # Log levels
+  root_level: "INFO"
+  component_levels:
+    core: "INFO"
+    scrapers: "WARNING"
+    executors: "INFO"
+    learning: "DEBUG"
+    compliance: "INFO"
+  
+  # Log destinations
+  file_logging: true
+  console_logging: true
+  log_rotation: true
+  max_log_size_mb: 100
+  
+  # Log format
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"
+
+# Data Storage
+storage:
+  # Database settings
+  database_type: "sqlite"
+  database_path: "data/system.db"
+  backup_enabled: true
+  
+  # File storage
+  output_directory: "output"
+  temp_directory: "tmp"
+  cache_directory: "cache"
+  
+  # Data retention
+  retention_policies:
+    logs: "30_days"
+    predictions: "90_days"
+    performance_data: "1_year"
+    compliance_records: "7_years"
+
+# API Configuration (if external APIs are used)
+api:
+  # OpenAI API (for content generation)
+  openai:
+    enabled: false
+    api_key: ""
+    model: "gpt-3.5-turbo"
+    max_tokens: 2000
+    temperature: 0.7
+  
+  # Google Cloud (for various services)
+  google_cloud:
+    enabled: false
+    project_id: ""
+    credentials_path: ""
+  
+  # Other external services
+  external_services:
+    translation_api: false
+    image_processing_api: false
+    speech_to_text_api: false
+
+# Development and Testing
+development:
+  # Testing settings
+  testing_enabled: false
+  mock_platforms: false
+  dry_run_mode: false
+  
+  # Debug settings
+  debug_mode: false
+  verbose_logging: false
+  performance_profiling: false
+  
+  # Development tools
+  auto_reload: false
+  hot_reload: false
